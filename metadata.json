@@ -1,0 +1,6 @@
+{
+  "name": "Fruit Slash",
+  "description": "Photorealistic arcade fruit slicing game with dynamic blade physics, realistic halved fruits, juice splatters, and classic, zen, and blitz modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

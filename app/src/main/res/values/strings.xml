@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Fruit Slash</string>
+    <string name="menu_subtitle">Photorealistic dojo blade action</string>
+    <string name="menu_swipe_hint">Swipe swiftly across flying fruit — dodge the iron bombs</string>
+    <string name="frenzy_badge">FRENZY</string>
+    <string name="paused_title">Paused</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_restart">Restart</string>
+    <string name="action_main_menu">Main Menu</string>
+    <string name="new_best_badge">NEW RECORD</string>
+    <string name="game_over_default">Round Complete</string>
+    <string name="final_score_label">FINAL SCORE</string>
+    <string name="stat_sliced">Sliced</string>
+    <string name="stat_max_combo">Best Combo</string>
+    <string name="stat_best">Best</string>
+    <string name="action_play_again">Play Again</string>
+    <string name="action_change_mode">Change Mode</string>
+    <string name="settings_title">Dojo Armory &amp; Audio</string>
+    <string name="blade_armory_label">BLADE STYLE</string>
+    <string name="equipped_badge">EQUIPPED</string>
+    <string name="sound_effects_title">Sound Effects</string>
+    <string name="sound_effects_subtitle">Slice, combo chime, and bomb audio</string>
+    <string name="haptics_title">Haptic Feedback</string>
+    <string name="haptics_subtitle">Tactile vibration on slices and impacts</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_hero_orange">Fresh navel orange</string>
+    <string name="cd_hero_bomb">Sparking cast-iron bomb</string>
+    <string name="cd_hero_apple">Fresh green apple</string>
+    <string name="cd_play_mode">Start %1$s mode</string>
+    <string name="cd_time_remaining">Time remaining</string>
+    <string name="cd_life_active">Remaining life</string>
+    <string name="cd_life_lost">Lost life</string>
+    <string name="cd_toggle_sound">Toggle sound effects</string>
+    <string name="cd_pause_game">Pause game</string>
+</resources>
